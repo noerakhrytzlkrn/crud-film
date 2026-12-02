@@ -1,0 +1,79 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eaf3fb;
+  color: #2c3e50;
+}
+
+header {
+  background: #a8cdee;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+header h1 { margin: 0; }
+
+main {
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(100, 150, 200, 0.2);
+  margin-bottom: 24px;
+}
+
+input[type="text"], textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #c5dbef;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+textarea { min-height: 80px; }
+
+button {
+  background: #6fa8dc;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover { background: #5a96cc; }
+
+.film-item {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(100, 150, 200, 0.2);
+  margin-bottom: 12px;
+}
+
+.film-item h3 {
+  margin: 0 0 8px;
+  color: #3d6a96;
+  text-transform: capitalize;
+}
+
+.film-item p {
+  margin: 0 0 12px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.btn-hapus {
+  background: #e08a8a;
+  margin-left: 8px;
+}
+
+.btn-hapus:hover { background: #cf7676; }
